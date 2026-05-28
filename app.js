@@ -9,7 +9,7 @@ while (true) {
     idade = parseInt(prompt("Por favor, digite sua idade:"));
 
     if (!isNaN(idade) && nome !== null && nome.trim() !== "" && isNaN(Number(nome))) {
-        break; // Sai do loop se a idade for um número válido e o nome não for vazio
+        break; // Sai do loop se a idade for um número válido e o nome não for vazio nem um número
     }
 
     alert("Entrada inválida. Por favor, digite um nome válido e uma idade numérica.");
